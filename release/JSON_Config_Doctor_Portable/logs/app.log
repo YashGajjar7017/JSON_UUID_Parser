@@ -1,0 +1,12 @@
+2026-11-04 18:16:59 [INFO] [root:102]: Logging initialized successfully. Log file: C:\Users\Admin\Desktop\Json validator\release\JSON_Config_Doctor_Portable\logs\app.log
+2026-11-04 18:16:59 [INFO] [StartupVerifier:36]: Found profiles: ['base_profile.json', 'custom_unique_profile.json', 'solar_inverter_profile.json']
+2026-11-04 18:16:59 [INFO] [src.core.profile_manager:60]: Loaded validation profile: solar_inverter_profile.json
+2026-11-04 18:16:59 [INFO] [StartupVerifier:45]: Startup self-check passed. Issues found: 11
+2026-11-17 14:45:43 [INFO] [root:102]: Logging initialized successfully. Log file: C:\Users\Admin\Downloads\Json validator\Json validator\release\JSON_Config_Doctor_Portable\logs\app.log
+2026-11-17 14:45:43 [INFO] [src.gui.app:66]: Application icon configured from C:\Users\Admin\Downloads\Json validator\Json validator\release\JSON_Config_Doctor_Portable\_internal\assets\icons\app_icon.png
+2026-11-17 14:45:44 [INFO] [src.core.profile_manager:60]: Loaded validation profile: base_profile.json
+2026-11-17 14:45:45 [INFO] [src.gui.main_window:52]: MainWindow initialized successfully.
+2026-11-17 14:46:16 [INFO] [root:102]: Logging initialized successfully. Log file: C:\Users\Admin\Downloads\Json validator\Json validator\release\JSON_Config_Doctor_Portable\logs\app.log
+2026-11-17 14:46:16 [INFO] [src.gui.app:66]: Application icon configured from C:\Users\Admin\Downloads\Json validator\Json validator\release\JSON_Config_Doctor_Portable\_internal\assets\icons\app_icon.png
+2026-11-17 14:46:16 [INFO] [src.core.profile_manager:60]: Loaded validation profile: base_profile.json
+2026-11-17 14:46:16 [INFO] [src.gui.main_window:52]: MainWindow initialized successfully.

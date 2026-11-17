@@ -1,0 +1,15 @@
+{
+  "app_name": "JSON Config Doctor",
+  "app_version": "1.0.0",
+  "organization": "Industrial JSON Tools",
+  "theme": "dark",
+  "window_width": 1200,
+  "window_height": 800,
+  "auto_backup": true,
+  "default_profile": "solar_inverter_profile.json",
+  "default_matching_key": "tagName",
+  "default_output_dir": "C:\\Users\\Admin\\AppData\\Local\\Temp\\pytest-of-Admin\\pytest-12\\test_additional_settings_page_0\\custom_output",
+  "recent_files": [],
+  "max_recent_files": 10,
+  "font_size": 10
+}

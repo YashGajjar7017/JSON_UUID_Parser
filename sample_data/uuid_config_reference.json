@@ -1,0 +1,21 @@
+{
+  "systemName": "InverterTelemetryGateway",
+  "version": "2.1.0",
+  "devices": [
+    {
+      "uuid": "e4b3a1a0-1b2c-4d3e-9f0a-112233445566",
+      "name": "East Plant Meter",
+      "ipAddress": "192.168.1.101",
+      "pollIntervalSeconds": 10,
+      "enabled": true
+    },
+    {
+      "uuid": "c9d8e7f6-5a4b-3c2d-1e0f-998877665544",
+      "name": "West Plant Inverter",
+      "ipAddress": "192.168.1.102",
+      "pollIntervalSeconds": 15,
+      "enabled": true
+    }
+  ]
+}
+

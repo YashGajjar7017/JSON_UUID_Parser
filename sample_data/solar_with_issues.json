@@ -1,0 +1,48 @@
+{
+  "vdinterval": 5,
+  "table": 1,
+  "parameters": [
+    {
+      "id": "1",
+      "requestID": 1,
+      "tagName": "IS-0-1---ASN_32",
+      "dataType": 2,
+      "reg": 10016,
+      "mf": 1.0,
+      "Alarm": 0,
+      "High": 0.0,
+      "Low": 0.0,
+      "add": 0.0,
+      "vd": 0
+    },
+    {
+      "id": "1",
+      "requestID": 1,
+      "tagName": "IS-0-1---ASN_32",
+      "dataType": "2",
+      "reg": 10016,
+      "mf": 1.0,
+      "Alarm": 0,
+      "High": 0.0,
+      "Low": 0.0,
+      "add": 0.0,
+      "vd": 0
+    },
+    {
+      "id": "3",
+      "requestID": 2,
+      "tagName": "IS-0-1---ASN_34",
+      "dataType": null,
+      "reg": 10017,
+      "mf": 0.01,
+      "Alarm": 0
+    },
+    {
+      "id": "4",
+      "requestID": 2,
+      "tagName": "IS-0-1---ASN_35",
+      "dataType": 99,
+      "reg": 10018
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "title": "General JSON Configuration Profile",
+  "description": "Validation profile for standard application and device JSON files",
+  "profile_type": "generic",
+  "version": "1.1.0",
+  "structure": {
+    "top_level": {
+      "type": ["object", "array"],
+      "allow_unexpected": true
+    }
+  },
+  "rules": {
+    "unique_fields": ["id", "key", "name", "tagName"],
+    "allow_null_fields": true
+  }
+}

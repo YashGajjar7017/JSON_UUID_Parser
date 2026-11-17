@@ -1,0 +1,113 @@
+{
+  "title": "Solar Meter & Inverter Configuration Profile",
+  "description": "Validation profile for solar PV inverters and energy meter telemetry configurations",
+  "profile_type": "solar_inverter",
+  "version": "1.1.0",
+  "structure": {
+    "top_level": {
+      "type": "object",
+      "required": [
+        "parameters"
+      ],
+      "recommended": [
+        "vdinterval",
+        "table"
+      ],
+      "field_types": {
+        "vdinterval": "integer",
+        "table": "integer",
+        "parameters": "array"
+      },
+      "defaults": {
+        "vdinterval": 5,
+        "table": 1
+      },
+      "allow_unexpected": true
+    },
+    "parameters_array": {
+      "field_name": "parameters",
+      "required": true,
+      "min_items": 1,
+      "required_fields": [
+        "id",
+        "tagName",
+        "dataType",
+        "reg"
+      ],
+      "recommended_fields": [
+        "requestID",
+        "mf",
+        "Alarm",
+        "High",
+        "Low",
+        "add",
+        "vd"
+      ],
+      "defaults": {
+        "requestID": 1,
+        "mf": 1.0,
+        "Alarm": 0,
+        "High": 0.0,
+        "Low": 0.0,
+        "add": 0.0,
+        "vd": 0
+      },
+      "field_types": {
+        "id": [
+          "string",
+          "integer"
+        ],
+        "requestID": "integer",
+        "tagName": "string",
+        "dataType": "integer",
+        "reg": "integer",
+        "mf": "number",
+        "Alarm": "integer",
+        "High": "number",
+        "Low": "number",
+        "add": "number",
+        "vd": "integer"
+      },
+      "disallow_null": [
+        "id",
+        "tagName",
+        "dataType",
+        "reg"
+      ],
+      "allowed_values": {
+        "dataType": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "warn_on_unexpected_fields": true
+    }
+  },
+  "rules": {
+    "unique_fields": [
+      "tagName",
+      "id",
+      "requestID"
+    ],
+    "tag_name_field": "tagName",
+    "check_duplicate_registers": "INFO",
+    "allow_null_fields": false,
+    "trusted_defaults": {
+      "vdinterval": 5,
+      "table": 1,
+      "requestID": 1,
+      "mf": 1.0,
+      "Alarm": 0,
+      "High": 0.0,
+      "Low": 0.0,
+      "add": 0.0,
+      "vd": 0
+    }
+  }
+}
